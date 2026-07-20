@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: learn-spring-ai
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        options:
+          model: qwen2.5-coder:14b
+      embedding:
+        options:
+          model: qwen3-embedding:0.6b
+    openai:
+      api-key:
+      chat:
+        options:
+          model: gpt-4o-mini
+          temperature: 0.9
+    vectorstore:
+      pgvector:
+        initialize-schema: true
+  datasource:
+    url: jdbc:postgresql://localhost:5432/my-test-vector-db
+    username: user
+    password: password
+    driver-class-name: org.postgresql.Driver
+  logging:
+    level:
+      org.springframework.ai:
+        chat.client: DEBUG
