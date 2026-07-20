@@ -7,7 +7,9 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class LearnSpringAiApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(LearnSpringAiApplication.class, args);
+        System.setProperty("user.timezone", "Asia/Kolkata"); // or "UTC"
+
+        SpringApplication.run(LearnSpringAiApplication.class, args);
 	}
 
 }
